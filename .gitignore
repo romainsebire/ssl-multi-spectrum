@@ -1,0 +1,34 @@
+# Data (S2A unlabeled ~124GB + labeled Kaggle data)
+data/s2a/
+
+# Model checkpoints
+*.pth
+checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated submissions (keep best_model_submission.csv)
+submission_*.csv
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+preview.png
+wandb/
