@@ -21,6 +21,8 @@ We explored **two complementary SSL approaches** and combined their strengths th
 
 **Best private leaderboard score: 87.5%** · Public leaderboard (full evaluation set): 75%
 
+* **Project Presentation**: For a detailed academic overview of the project, see the [academic_project_presentation.pdf](academic_project_presentation.pdf).
+
 ---
 
 ## Method
@@ -31,6 +33,15 @@ We explored **two complementary SSL approaches** and combined their strengths th
 - **Task**: 4-class crop disease classification — Aphid, Blast, RPH, Rust
 - **Constraint**: Only 900 labeled samples (720 train / 180 val), severe class imbalance
 - **Unlabeled data**: 127,727 Sentinel-2A satellite acquisitions across 24,964 locations (~124 GB)
+
+#### Sample Imagery
+
+| RGB | Near-Infrared (NIR) |
+| :---: | :---: |
+| ![Sample 1 RGB](sample_images/5bf370118f3043f1bbeafbb91bd78f32_RGB.png) | ![Sample 1 NIR](sample_images/5bf370118f3043f1bbeafbb91bd78f32_NIR.png) |
+| ![Sample 2 RGB](sample_images/b6eeb2bfd281476883fc273b61133e60_RGB.png) | ![Sample 2 NIR](sample_images/b6eeb2bfd281476883fc273b61133e60_NIR.png) |
+
+*Figure 1: Side-by-side comparison of RGB and Near-Infrared (NIR) bands for two sample satellite acquisitions in the agricultural dataset. NIR band visualization helps reveal vegetation density and health features.*
 
 ### Approach A — SimCLR + MAE with ViT-Small
 
@@ -89,9 +100,11 @@ Band statistics computed on the S2A agricultural dataset:
 
 ```
 ├── README.md
+├── academic_project_presentation.pdf  # Academic project presentation slides (PDF)
 ├── best_model_submission.csv          # Final Kaggle submission (87.5%)
 ├── notebooks/
 │   └── satmae_ssl_pipeline.ipynb      # Approach B: full SatMAE pipeline (Colab)
+├── sample_images/                     # Sample satellite images (RGB vs NIR grid)
 ├── src/
 │   ├── data/
 │   │   ├── compute_band_stats.py      # Compute per-band mean/std from S2A data
